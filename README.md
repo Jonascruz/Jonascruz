@@ -31,4 +31,6 @@ Profissional com mais de 15 anos de experiência liderando projetos sistêmicos 
 ### 🔗 Conecte-se comigo
 * **LinkedIn:** [linkedin.com/in/jonasncruz](https://www.linkedin.com/in/jonasncruz)
 * **Portfólio Executivo:** [jonasncruz.notion.site/portfolio-executivo-jonas-cruz](https://jonasncruz.notion.site/portfolio-executivo-jonas-cruz)
+* **Orcid:** [orcid.org/0009-0007-0802-5535](https://orcid.org/0009-0007-0802-5535)
+* **Credly Badges:** [credly.com/users/jonasnogueiradacruz](https://www.credly.com/users/jonasnogueiradacruz)
 * **Localização:** Rio de Janeiro, Brasil
