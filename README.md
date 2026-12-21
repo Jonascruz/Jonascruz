@@ -10,7 +10,7 @@ Profissional com mais de 15 anos de experiência liderando projetos sistêmicos 
 * **Gestão de Projetos & Portfólio (PMP®):** Planejamento estratégico, controle de escopo, cronograma, riscos e indicadores executivos.
 * **Excelência Operacional (Lean Six Sigma Black Belt):** Mapeamento de fluxos de valor, eliminação de desperdícios ocultos em processos digitais e redução de variabilidade operacional.
 * **Automação & Engenharia de Dados:** Desenvolvimento de pipelines analíticos, integração entre sistemas legados e modernos, RPA e agentes de IA para suporte à decisão.
-* **Formação Acadêmica:** Graduado em Tecnologia em Sistemas de Computação (UFF), MBA em Desenvolvimento de Sistemas e graduando em Licenciatura em Matemática (UNIRIO).
+* **Formação Acadêmica:** Graduado em Tecnologia em Sistemas de Computação (UFF) e MBA em Desenvolvimento de Sistemas.
 
 ---
 
